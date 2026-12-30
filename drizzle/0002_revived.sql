@@ -1,0 +1,1 @@
+ALTER TABLE "runs" ADD COLUMN "revived" boolean DEFAULT false NOT NULL;
